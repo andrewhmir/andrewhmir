@@ -4,13 +4,13 @@
   </a>
 </div>
 
-### Software engineer in Metro Manila.
+### Software Engineer
 
 I like art, and I have fun building things. Most of what I build starts with something in daily life that feels like it shouldn't be that hard: handing over a card at the checkout, a clerk retyping a name at a hospital records desk, a commute that only regulars know how to make.
 
 I finished high school at San Beda College Alabang in 2026 with High Honors, and I am spending the gap year as a software engineer at a private AI company.
 
-[**Portfolio**](https://andrewhmir.github.io/) · [**Résumé**](https://drive.google.com/file/d/1Dd5AECb8WimWRpOjMofhmcadmwQig9br/view) · [**LinkedIn**](https://www.linkedin.com/in/andrew-alangcao/) · [**Email**](mailto:andrew.alangcao@gmail.com)
+[**Portfolio**](https://andrewhmir.github.io/) · [**Résumé**](https://drive.google.com/file/d/1Dd5AECb8WimWRpOjMofhmcadmwQig9br/view) · [**LinkedIn**](https://www.linkedin.com/in/andrew-alangcao/)
 
 ---
 
@@ -21,10 +21,6 @@ I finished high school at San Beda College Alabang in 2026 with High Honors, and
 - An offline-first field survey platform: enumerators collect answers without a signal, then Whisper and LLM classification turn recordings into coded data over PostgreSQL. It runs live field surveys, and production has carried more than 500 concurrent users.
 - A brand-survey studio for sari-sari store interviews, where brands set up campaigns and results land the same day the interview happens.
 - A permission-aware internal workspace in Rust (axum, sqlx) and React, behind Entra ID single sign-on.
-
-**Co-founder** — Hivemind · June 2026 to now
-
-- A company's own documents, conversations and code, indexed so the company can answer what it already knows — with citations, and inside the permissions people already have.
 
 ## Selected work
 
