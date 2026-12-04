@@ -47,10 +47,16 @@ I finished high school at San Beda College Alabang in 2026 with High Honors, and
 
 ## Tools and areas
 
-**Languages** `Python` `TypeScript` `JavaScript` `SQL` `C++ (embedded)` `Rust`
+**Languages**
 
-**ML and vision** `deep learning` `computer vision` `RAG` `Whisper` `OCR pipelines`
+<img src="assets/tools/python.svg" alt="Python" height="32"> <img src="assets/tools/typescript.svg" alt="TypeScript" height="32"> <img src="assets/tools/javascript.svg" alt="JavaScript" height="32"> <img src="assets/tools/sql.svg" alt="SQL" height="32"> <img src="assets/tools/cpp.svg" alt="C++ (embedded)" height="32"> <img src="assets/tools/rust.svg" alt="Rust" height="32">
 
-**Systems and data** `Linux` `systemd` `Docker` `PostgreSQL` `SQLite` `Raspberry Pi` `Tailscale`
+**ML and vision**
+
+<img src="assets/tools/deep-learning.svg" alt="Deep learning" height="32"> <img src="assets/tools/computer-vision.svg" alt="Computer vision" height="32"> <img src="assets/tools/rag.svg" alt="Retrieval-augmented generation" height="32"> <img src="assets/tools/whisper.svg" alt="Whisper" height="32"> <img src="assets/tools/ocr.svg" alt="OCR pipelines" height="32">
+
+**Systems and data**
+
+<img src="assets/tools/linux.svg" alt="Linux" height="32"> <img src="assets/tools/systemd.svg" alt="systemd" height="32"> <img src="assets/tools/docker.svg" alt="Docker" height="32"> <img src="assets/tools/postgresql.svg" alt="PostgreSQL" height="32"> <img src="assets/tools/sqlite.svg" alt="SQLite" height="32"> <img src="assets/tools/raspberrypi.svg" alt="Raspberry Pi" height="32"> <img src="assets/tools/tailscale.svg" alt="Tailscale" height="32">
 
 <sub>Paintings: Fernando Amorsolo y Cueto (1892–1972). They also hang over [my portfolio](https://andrewhmir.github.io/).</sub>
